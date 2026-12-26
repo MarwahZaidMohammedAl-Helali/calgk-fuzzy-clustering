@@ -1,0 +1,89 @@
+{"set": "tab:possum", "n": 89, "d0": 9, "d": 9, "K": 5, "rec": [0.618, 0.549], "small": 12, "big": 33}
+{"set": "tab:Oslo", "n": 332, "d0": 8, "d": 8, "K": 4, "rec": [0.307, 0.319], "small": 32, "big": 113}
+{"set": "tab:College", "n": 777, "d0": 17, "d": 17, "K": 2, "rec": [0.746, 0.699], "small": 212, "big": 565}
+{"set": "tab:Hawks", "n": 891, "d0": 5, "d": 5, "K": 3, "rec": [0.963, 0.956], "small": 69, "big": 567}
+{"set": "tab:Kershaw", "n": 3402, "d0": 6, "d": 6, "K": 4, "rec": [0.992, 0.993], "small": 83, "big": 2060}
+{"set": "tab:mlb_players_18", "n": 1264, "d0": 16, "d": 16, "K": 9, "rec": [0.564, 0.708], "small": 59, "big": 642}
+{"set": "tab:Weather", "n": 3655, "d0": 17, "d": 17, "K": 5, "rec": [0.695, 0.887], "small": 731, "big": 731}
+{"set": "tab:leaf_id_flavia", "n": 1907, "d0": 49, "d": 30, "K": 5, "rec": [0.598, 0.837], "small": 77, "big": 852}
+{"set": "tab:Caterpillars", "n": 253, "d0": 14, "d": 14, "K": 5, "rec": [0.866, 0.86], "small": 40, "big": 64}
+{"set": "tab:hfi", "n": 74, "d0": 107, "d": 30, "K": 5, "rec": [0.466, 0.488], "small": 10, "big": 17}
+{"set": "tab:Davis", "n": 181, "d0": 4, "d": 4, "K": 2, "rec": [0.622, 0.571], "small": 82, "big": 99}
+{"set": "tab:leafshape", "n": 286, "d0": 7, "d": 7, "K": 2, "rec": [0.583, 0.467], "small": 94, "big": 192}
+{"set": "cyt:Sepsis", "n": 5000, "d0": 6, "d": 6, "K": 6, "rec": [0.975, 0.97], "small": 33, "big": 3608}
+{"set": "cyt:OMIP", "n": 4998, "d0": 26, "d": 26, "K": 11, "rec": [0.952, 0.96], "small": 13, "big": 1462}
+{"set": "cyt:PD", "n": 5000, "d0": 10, "d": 10, "K": 6, "rec": [0.961, 0.971], "small": 10, "big": 4436}
+{"set": "img:core50", "n": 5000, "d0": 768, "d": 30, "K": 10, "rec": [0.857, 0.931], "small": 484, "big": 516}
+{"set": "img:organcmnist", "n": 5000, "d0": 784, "d": 30, "K": 11, "rec": [0.543, 0.725], "small": 213, "big": 1114}
+{"set": "cyt:Samusik", "n": 4986, "d0": 39, "d": 30, "K": 20, "rec": [0.942, 0.888], "small": 13, "big": 1124}
+{"set": "img:organsmnist", "n": 5000, "d0": 784, "d": 30, "K": 11, "rec": [0.276, 0.593], "small": 220, "big": 1217}
+{"set": "img:retinamnist", "n": 1080, "d0": 2352, "d": 30, "K": 5, "rec": [0.254, 0.187], "small": 66, "big": 486}
+{"set": "ram:alzheimer", "n": 1151, "d0": 885, "d": 30, "K": 2, "rec": [0.77, 0.616], "small": 275, "big": 876}
+{"set": "ram:biomolecules_reference", "out": "n 0, classes 0"}
+{"set": "ram:breast_cancer_subtypes", "n": 641, "d0": 1250, "d": 30, "K": 4, "rec": [0.454, 0.484], "small": 114, "big": 221}
+{"set": "ram:cancer_cell_(cooh)2", "n": 627, "d0": 2090, "d": 30, "K": 12, "rec": [0.969, 0.959], "small": 49, "big": 64}
+{"set": "img:dermamnist", "n": 5000, "d0": 2352, "d": 30, "K": 7, "rec": [0.205, 0.354], "small": 54, "big": 3342}
+{"set": "ram:cancer_cell_cooh", "n": 633, "d0": 2090, "d": 30, "K": 12, "rec": [0.947, 0.931], "small": 50, "big": 64}
+{"set": "ram:cancer_cell_nh2", "n": 632, "d0": 2090, "d": 30, "K": 12, "rec": [0.964, 0.924], "small": 50, "big": 65}
+{"set": "ram:comfile_stroke", "n": 4020, "d0": 724, "d": 30, "K": 2, "rec": [0.955, 0.987], "small": 2010, "big": 2010}
+{"set": "ram:covid19_salvia", "n": 2501, "d0": 885, "d": 30, "K": 3, "rec": [0.418, 0.281], "small": 750, "big": 925}
+{"set": "ram:covid19_serum", "n": 60, "d0": 1174, "d": 30, "K": 2, "rec": [0.391, 0.53], "small": 30, "big": 30}
+{"set": "ram:chlorinated_samples", "n": 230, "d0": 2473, "d": 30, "K": 2, "rec": [0.749, 0.687], "small": 76, "big": 154}
+{"set": "ram:diabetes_skin_ages", "out": "n 0, classes 0"}
+{"set": "ram:diabetes_skin_ear_lobe", "out": "n 11, classes 1"}
+{"set": "ram:diabetes_skin_inner_arm", "out": "n 11, classes 1"}
+{"set": "ram:diabetes_skin_thumbnail", "out": "n 11, classes 1"}
+{"set": "ram:diabetes_skin_vein", "out": "n 11, classes 1"}
+{"set": "ram:cspp_serum_metabolites", "n": 150, "d0": 2048, "d": 30, "K": 3, "rec": [0.98, 0.868], "small": 50, "big": 50}
+{"set": "ram:head_neck_cancer", "n": 111, "d0": 1004, "d": 30, "K": 4, "rec": [0.495, 0.352], "small": 19, "big": 39}
+{"set": "ram:illicit_adulterants_ft_raman", "out": "n 0, classes 0"}
+{"set": "ram:illicit_adulterants_sers", "out": "n 0, classes 0"}
+{"set": "ram:hair_dyes_sers", "n": 1713, "d0": 1340, "d": 30, "K": 4, "rec": [0.807, 0.998], "small": 150, "big": 754}
+{"set": "ram:infra_art_raman", "n": 164, "d0": 1666, "d": 30, "K": 5, "rec": [0.484, 0.372], "small": 18, "big": 61}
+{"set": "ram:infant_formula_raman", "n": 363, "d0": 1738, "d": 30, "K": 22, "rec": [0.456, 0.046], "small": 11, "big": 24}
+{"set": "ram:locust_phase_hemolymph", "n": 5000, "d0": 855, "d": 30, "K": 2, "rec": [0.794, 0.995], "small": 2500, "big": 2500}
+{"set": "ram:liver_cancer_raman", "n": 5000, "d0": 889, "d": 30, "K": 2, "rec": [0.482, 0.505], "small": 2480, "big": 2520}
+{"set": "ram:marine_pathogens_binary", "n": 261, "d0": 1200, "d": 30, "K": 2, "rec": [0.969, 0.852], "small": 111, "big": 150}
+{"set": "ram:marine_pathogens", "n": 1138, "d0": 1200, "d": 30, "K": 8, "rec": [0.998, 0.966], "small": 102, "big": 150}
+{"set": "ram:microplastics_training_clean", "n": 156, "d0": 1081, "d": 30, "K": 7, "rec": [0.876, 0.901], "small": 10, "big": 43}
+{"set": "ram:nanoplastics_individual", "n": 1000, "d0": 467, "d": 30, "K": 5, "rec": [0.978, 0.98], "small": 200, "big": 200}
+{"set": "ram:microplastics_weathered", "n": 77, "d0": 1144, "d": 30, "K": 3, "rec": [0.505, 0.464], "small": 13, "big": 38}
+{"set": "ram:nist_ecsers_drugs", "out": "n 48, classes 4"}
+{"set": "ram:ocean_polymers_raw", "out": "n 54, classes 2"}
+{"set": "ram:organic_compounds_raw", "out": "n 0, classes 0"}
+{"set": "ram:organic_compounds_preprocess", "out": "n 5000, classes 377"}
+{"set": "ram:parkinson", "n": 1476, "d0": 885, "d": 30, "K": 2, "rec": [0.378, 0.304], "small": 600, "big": 876}
+{"set": "ram:pharmaceutical_ingredients", "out": "n 3510, classes 32"}
+{"set": "ram:raman_mpi", "n": 5000, "d0": 1118, "d": 30, "K": 14, "rec": [0.739, 0.792], "small": 107, "big": 624}
+{"set": "ram:rod_minerals", "n": 114, "d0": 951, "d": 30, "K": 8, "rec": [0.932, 0.958], "small": 10, "big": 22}
+{"set": "ram:rruff_mineral_preprocess", "out": "n 50, classes 5"}
+{"set": "ram:rruff_mineral_raw", "out": "n 961, classes 63"}
+{"set": "ram:sers_gna_bacteria", "n": 117, "d0": 1024, "d": 30, "K": 3, "rec": [0.715, 0.474], "small": 39, "big": 39}
+{"set": "ram:serum_alzheimer_disease", "n": 3417, "d0": 724, "d": 30, "K": 3, "rec": [0.211, 0.916], "small": 1005, "big": 1407}
+{"set": "ram:serum_prostate_cancer", "n": 5000, "d0": 725, "d": 30, "K": 3, "rec": [0.405, 0.848], "small": 1271, "big": 1865}
+{"set": "ram:single_cell_prokaryotes", "n": 782, "d0": 2333, "d": 30, "K": 6, "rec": [0.954, 0.976], "small": 120, "big": 141}
+{"set": "ram:slopp", "n": 109, "d0": 1881, "d": 30, "K": 8, "rec": [0.901, 0.787], "small": 10, "big": 24}
+{"set": "ram:slopp_e", "out": "n 59, classes 3"}
+{"set": "ram:stroke_urine_sers_532", "n": 5000, "d0": 1154, "d": 30, "K": 2, "rec": [0.167, 0.415], "small": 2252, "big": 2748}
+{"set": "ram:raman_spi", "n": 396, "d0": 3725, "d": 30, "K": 14, "rec": [0.953, 0.918], "small": 13, "big": 90}
+{"set": "sc:ts_fat", "n": 4968, "d0": 2000, "d": 30, "K": 17, "rec": [0.822, 0.874], "small": 11, "big": 1368}
+{"set": "sc:ts_lung", "n": 4994, "d0": 2000, "d": 30, "K": 28, "rec": [0.921, 0.913], "small": 10, "big": 1256}
+{"set": "sc:ts_muscle", "n": 4964, "d0": 2000, "d": 30, "K": 19, "rec": [0.927, 0.948], "small": 11, "big": 2472}
+{"set": "sc:ts_spleen", "n": 4968, "d0": 2000, "d": 30, "K": 17, "rec": [0.916, 0.922], "small": 20, "big": 1187}
+{"set": "sc:tms_all", "out": "n 4795, classes 79"}
+{"set": "sc:tms_kidney", "n": 4995, "d0": 2000, "d": 30, "K": 21, "rec": [0.784, 0.852], "small": 19, "big": 951}
+{"set": "sc:tms_heart", "n": 5000, "d0": 2000, "d": 30, "K": 16, "rec": [0.93, 0.938], "small": 16, "big": 1669}
+{"set": "sc:tms_liver", "n": 5000, "d0": 2000, "d": 30, "K": 13, "rec": [0.959, 0.972], "small": 15, "big": 1986}
+{"set": "sc:tms_lung", "n": 4984, "d0": 2000, "d": 30, "K": 26, "rec": [0.843, 0.845], "small": 10, "big": 1619}
+{"set": "sc:tms_marrow", "n": 4994, "d0": 2000, "d": 30, "K": 22, "rec": [0.72, 0.835], "small": 13, "big": 1214}
+{"set": "sc:tms_muscle2", "n": 5000, "d0": 2000, "d": 30, "K": 9, "rec": [0.966, 0.97], "small": 25, "big": 2165}
+{"set": "sc:pig_bulbourethral", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_epididymis", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_hypothalamus", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_pituitary", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_prostate", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_seminal_vesicle", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:pig_testis", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:cow_caruncle_20k", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:chicken_ovary_uterus_20k", "err": "KeyError(\"Unable to synchronously open object (object 'cell_type' doesn't exist)\")"}
+{"set": "sc:tms_spleen", "n": 3834, "d0": 2000, "d": 30, "K": 6, "rec": [0.972, 0.97], "small": 21, "big": 2851}

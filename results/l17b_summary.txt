@@ -1,0 +1,61 @@
+runs {'NEW': 189, 'mclustish': 189, 'gmm_tied': 189, 'gmm_full': 189, 'km_sil': 189, 'fcm_xb': 189, 'isosplit': 189, 'sigclust': 189, 'pdip': 189, 'hdb': 189, 'uniforce': 189, 'gmm_tied+rule': 189, 'km+rule': 189} failed {}
+52 primary sets with every method
+
+PART 2, primary, ARI: 52 units, NEW mean 0.437
+  gmm_tied+rule  0.416  NEW wins 32 loses 17  p 0.07  Holm 0.14
+  km_sil         0.397  NEW wins 28 loses 20  p 0.14  Holm 0.14
+  isosplit       0.378  NEW wins 35 loses 15  p 0.0094  Holm 0.038 *
+  km+rule        0.370  NEW wins 36 loses 15  p 0.00098  Holm 0.0068 *
+  gmm_full       0.369  NEW wins 35 loses 15  p 0.015  Holm 0.046 *
+  gmm_tied       0.365  NEW wins 32 loses 18  p 0.0067  Holm 0.033 *
+  mclustish      0.344  NEW wins 36 loses 14  p 0.0008  Holm 0.0068 *
+  sigclust       0.328  NEW wins 39 loses 13  p 0.00075  Holm 0.0068 *
+  fcm_xb         0.320  NEW wins 38 loses 13  p 0.00095  Holm 0.0068 *
+  hdb            0.300  NEW wins 43 loses  9  p 3.1e-06  Holm 3.4e-05 *
+  pdip           0.282  NEW wins 41 loses 11  p 2.9e-05  Holm 0.00029 *
+  uniforce       0.212  NEW wins 45 loses  7  p 2.3e-06  Holm 2.7e-05 *
+
+primary, NMI: 52 units, NEW mean 0.560
+  gmm_tied       0.552  NEW wins 30 loses 20  p 0.34  Holm 0.34
+  gmm_tied+rule  0.536  NEW wins 29 loses 17  p 0.12  Holm 0.23
+  mclustish      0.503  NEW wins 36 loses 15  p 0.0013  Holm 0.0054 *
+  isosplit       0.492  NEW wins 34 loses 18  p 0.0019  Holm 0.0057 *
+  km+rule        0.490  NEW wins 39 loses 12  p 0.0001  Holm 0.00071 *
+  gmm_full       0.474  NEW wins 37 loses 13  p 0.00013  Holm 0.00076 *
+  km_sil         0.459  NEW wins 36 loses 15  p 0.00036  Holm 0.0018 *
+  hdb            0.416  NEW wins 42 loses 10  p 8.1e-08  Holm 9e-07 *
+  sigclust       0.413  NEW wins 38 loses 12  p 7.8e-06  Holm 6.2e-05 *
+  pdip           0.373  NEW wins 43 loses  8  p 3.9e-07  Holm 3.9e-06 *
+  fcm_xb         0.362  NEW wins 42 loses 10  p 6.3e-07  Holm 5.7e-06 *
+  uniforce       0.302  NEW wins 46 loses  6  p 1.8e-08  Holm 2.2e-07 *
+
+all 63, ARI: 63 units, NEW mean 0.382
+  gmm_tied+rule  0.361  NEW wins 37 loses 18  p 0.023  Holm 0.047 *
+  km_sil         0.340  NEW wins 36 loses 22  p 0.038  Holm 0.047 *
+  km+rule        0.319  NEW wins 44 loses 17  p 0.00013  Holm 0.001 *
+  isosplit       0.318  NEW wins 44 loses 17  p 0.00097  Holm 0.0048 *
+  gmm_full       0.316  NEW wins 42 loses 17  p 0.004  Holm 0.012 *
+  gmm_tied       0.313  NEW wins 39 loses 19  p 0.0012  Holm 0.0048 *
+  mclustish      0.304  NEW wins 42 loses 18  p 0.00072  Holm 0.0043 *
+  fcm_xb         0.277  NEW wins 46 loses 15  p 0.00014  Holm 0.001 *
+  sigclust       0.276  NEW wins 46 loses 15  p 9.3e-05  Holm 0.00083 *
+  hdb            0.250  NEW wins 53 loses 10  p 1.2e-07  Holm 1.3e-06 *
+  pdip           0.235  NEW wins 51 loses 12  p 1.8e-06  Holm 1.8e-05 *
+  uniforce       0.177  NEW wins 55 loses  8  p 1e-07  Holm 1.2e-06 *
+
+families, ARI: 37 units, NEW mean 0.402
+  gmm_tied+rule  0.416  NEW wins 20 loses 14  p 0.6  Holm 1
+  km_sil         0.402  NEW wins 19 loses 15  p 0.56  Holm 1
+  km+rule        0.370  NEW wins 23 loses 12  p 0.038  Holm 0.17
+  fcm_xb         0.342  NEW wins 25 loses 11  p 0.065  Holm 0.2
+  gmm_tied       0.340  NEW wins 21 loses 14  p 0.029  Holm 0.17
+  isosplit       0.338  NEW wins 26 loses 11  p 0.019  Holm 0.13
+  gmm_full       0.332  NEW wins 25 loses 10  p 0.031  Holm 0.17
+  mclustish      0.301  NEW wins 26 loses 10  p 0.0011  Holm 0.011 *
+  sigclust       0.299  NEW wins 27 loses 10  p 0.014  Holm 0.11
+  hdb            0.273  NEW wins 31 loses  6  p 0.0001  Holm 0.0013 *
+  pdip           0.266  NEW wins 29 loses  8  p 0.0011  Holm 0.011 *
+  uniforce       0.201  NEW wins 31 loses  6  p 0.0001  Holm 0.0013 *
+
+mean |log2(k found / true K)| {'NEW': 1.0, 'mclustish': 1.38, 'gmm_tied': 1.38, 'gmm_full': 1.19, 'km_sil': 1.3, 'fcm_xb': 1.41, 'isosplit': 1.1, 'sigclust': 1.23, 'pdip': 1.67, 'hdb': 0.95, 'uniforce': 1.69, 'gmm_tied+rule': 1.22, 'km+rule': 1.11}
+one-group test z <= 2 (sets, any repeat): ['img:retinamnist', 'ram:infra_art_raman', 'ram:head_neck_cancer', 'ram:microplastics_weathered', 'tab:hfi', 'ram:covid19_serum', 'tab:Davis']

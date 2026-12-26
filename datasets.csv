@@ -1,0 +1,64 @@
+dataset,type,source,objects,variables,variables_after_preparation,classes,ARI_LDA,ARI_5NN,primary
+possum,Table,"R package, see prep17.py",89,9,9,5,0.618,0.549,yes
+Oslo,Table,"R package, see prep17.py",332,8,8,4,0.307,0.319,no
+College,Table,"R package, see prep17.py",777,17,17,2,0.746,0.699,yes
+Hawks,Table,"R package, see prep17.py",891,5,5,3,0.963,0.956,yes
+Kershaw,Table,"R package, see prep17.py",3402,6,6,4,0.992,0.993,yes
+mlb_players_18,Table,"R package, see prep17.py",1264,16,16,9,0.564,0.708,yes
+Weather,Table,"R package, see prep17.py",3655,17,17,5,0.695,0.887,yes
+leaf_id_flavia,Table,"R package, see prep17.py",1907,49,30,5,0.598,0.837,yes
+Caterpillars,Table,"R package, see prep17.py",253,14,14,5,0.866,0.86,yes
+hfi,Table,"R package, see prep17.py",74,107,30,5,0.466,0.488,no
+Davis,Table,"R package, see prep17.py",181,4,4,2,0.622,0.571,yes
+leafshape,Table,"R package, see prep17.py",286,7,7,2,0.583,0.467,yes
+Sepsis,Cytometry,10.5281/zenodo.7134723,5000,6,6,6,0.975,0.97,yes
+OMIP,Cytometry,10.5281/zenodo.7134723,4998,26,26,11,0.952,0.96,yes
+PD,Cytometry,10.5281/zenodo.7134723,5000,10,10,6,0.961,0.971,yes
+core50,Image,MedMNIST (10.1038/s41597-022-01721-8) or 10.5281/zenodo.25637862,5000,768,30,10,0.857,0.931,yes
+organcmnist,Image,MedMNIST (10.1038/s41597-022-01721-8) or 10.5281/zenodo.25637862,5000,784,30,11,0.543,0.725,yes
+Samusik,Cytometry,10.5281/zenodo.7134723,4986,39,30,20,0.942,0.888,yes
+organsmnist,Image,MedMNIST (10.1038/s41597-022-01721-8) or 10.5281/zenodo.25637862,5000,784,30,11,0.276,0.593,yes
+retinamnist,Image,MedMNIST (10.1038/s41597-022-01721-8) or 10.5281/zenodo.25637862,1080,2352,30,5,0.254,0.187,no
+alzheimer,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),1151,885,30,2,0.77,0.616,yes
+breast_cancer_subtypes,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),641,1250,30,4,0.454,0.484,no
+cancer_cell_(cooh)2,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),627,2090,30,12,0.969,0.959,yes
+dermamnist,Image,MedMNIST (10.1038/s41597-022-01721-8) or 10.5281/zenodo.25637862,5000,2352,30,7,0.205,0.354,no
+cancer_cell_cooh,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),633,2090,30,12,0.947,0.931,yes
+cancer_cell_nh2,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),632,2090,30,12,0.964,0.924,yes
+comfile_stroke,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),4020,724,30,2,0.955,0.987,yes
+covid19_salvia,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),2501,885,30,3,0.418,0.281,no
+covid19_serum,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),60,1174,30,2,0.391,0.53,yes
+chlorinated_samples,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),230,2473,30,2,0.749,0.687,yes
+cspp_serum_metabolites,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),150,2048,30,3,0.98,0.868,yes
+head_neck_cancer,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),111,1004,30,4,0.495,0.352,no
+hair_dyes_sers,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),1713,1340,30,4,0.807,0.998,yes
+infra_art_raman,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),164,1666,30,5,0.484,0.372,no
+infant_formula_raman,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),363,1738,30,22,0.456,0.046,no
+locust_phase_hemolymph,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),5000,855,30,2,0.794,0.995,yes
+liver_cancer_raman,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),5000,889,30,2,0.482,0.505,yes
+marine_pathogens_binary,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),261,1200,30,2,0.969,0.852,yes
+marine_pathogens,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),1138,1200,30,8,0.998,0.966,yes
+microplastics_training_clean,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),156,1081,30,7,0.876,0.901,yes
+nanoplastics_individual,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),1000,467,30,5,0.978,0.98,yes
+microplastics_weathered,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),77,1144,30,3,0.505,0.464,yes
+parkinson,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),1476,885,30,2,0.378,0.304,no
+raman_mpi,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),5000,1118,30,14,0.739,0.792,yes
+rod_minerals,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),114,951,30,8,0.932,0.958,yes
+sers_gna_bacteria,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),117,1024,30,3,0.715,0.474,yes
+serum_alzheimer_disease,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),3417,724,30,3,0.211,0.916,yes
+serum_prostate_cancer,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),5000,725,30,3,0.405,0.848,yes
+single_cell_prokaryotes,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),782,2333,30,6,0.954,0.976,yes
+slopp,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),109,1881,30,8,0.901,0.787,yes
+stroke_urine_sers_532,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),5000,1154,30,2,0.167,0.415,no
+raman_spi,Raman spectra,RamanBench (10.48550/arXiv.2605.02003),396,3725,30,14,0.953,0.918,yes
+ts_fat,Single-cell expression,10.5281/zenodo.25165232,4968,2000,30,17,0.822,0.874,yes
+ts_lung,Single-cell expression,10.5281/zenodo.25165232,4994,2000,30,28,0.921,0.913,yes
+ts_muscle,Single-cell expression,10.5281/zenodo.25165232,4964,2000,30,19,0.927,0.948,yes
+ts_spleen,Single-cell expression,10.5281/zenodo.25165232,4968,2000,30,17,0.916,0.922,yes
+tms_kidney,Single-cell expression,10.5281/zenodo.25165232,4995,2000,30,21,0.784,0.852,yes
+tms_heart,Single-cell expression,10.5281/zenodo.25165232,5000,2000,30,16,0.93,0.938,yes
+tms_liver,Single-cell expression,10.5281/zenodo.25165232,5000,2000,30,13,0.959,0.972,yes
+tms_lung,Single-cell expression,10.5281/zenodo.25165232,4984,2000,30,26,0.843,0.845,yes
+tms_marrow,Single-cell expression,10.5281/zenodo.25165232,4994,2000,30,22,0.72,0.835,yes
+tms_muscle2,Single-cell expression,10.5281/zenodo.25165232,5000,2000,30,9,0.966,0.97,yes
+tms_spleen,Single-cell expression,10.5281/zenodo.25165232,3834,2000,30,6,0.972,0.97,yes

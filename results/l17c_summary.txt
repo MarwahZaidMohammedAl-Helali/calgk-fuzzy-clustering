@@ -1,0 +1,114 @@
+52 sets
+
+H3a, as published, brier: NEW calibrated 0.533
+  raw FCM         0.622 wins 35 loses 16 p 1.8e-03 Holm 1.8e-03 *
+  raw NEW         0.652 wins 41 loses 5 p 1.9e-08 Holm 1.3e-07 *
+  raw GK          0.677 wins 39 loses 11 p 8.0e-05 Holm 1.6e-04 *
+  raw t_tied      0.691 wins 43 loses 7 p 5.2e-08 Holm 2.6e-07 *
+  raw gauss_tied  0.702 wins 42 loses 7 p 8.1e-08 Holm 3.1e-07 *
+  raw gauss_full  0.709 wins 46 loses 4 p 2.4e-08 Holm 1.4e-07 *
+  raw GK_window   0.717 wins 44 loses 5 p 7.8e-09 Holm 7.8e-08 *
+  raw t_full      0.720 wins 45 loses 5 p 8.2e-09 Holm 7.8e-08 *
+  raw GG          0.722 wins 44 loses 6 p 7.7e-08 Holm 3.1e-07 *
+  raw GK_entropy  0.747 wins 46 loses 5 p 4.0e-09 Holm 4.4e-08 *
+  raw FCM_window  0.764 wins 44 loses 8 p 9.1e-09 Holm 7.8e-08 *
+
+H3b, rivals with our step, brier: NEW calibrated 0.533
+  cal GK_window   0.552 wins 28 loses 20 p 2.0e-01 Holm 2.0e-01
+  cal t_full      0.565 wins 29 loses 20 p 9.2e-02 Holm 1.8e-01
+  cal t_tied      0.573 wins 34 loses 13 p 5.2e-04 Holm 3.1e-03 *
+  cal gauss_tied  0.592 wins 30 loses 16 p 9.2e-03 Holm 2.8e-02 *
+  cal gauss_full  0.595 wins 34 loses 15 p 4.0e-03 Holm 1.6e-02 *
+  cal GG          0.602 wins 33 loses 16 p 2.7e-03 Holm 1.4e-02 *
+  cal GK_entropy  0.612 wins 37 loses 12 p 1.4e-04 Holm 9.5e-04 *
+  cal FCM_window  0.659 wins 40 loses 12 p 1.5e-06 Holm 1.4e-05 *
+  cal GK          0.668 wins 37 loses 11 p 8.3e-05 Holm 6.7e-04 *
+  cal FCM         0.686 wins 42 loses 10 p 1.2e-06 Holm 1.2e-05 *
+
+H3a, as published, auc: NEW calibrated 0.684
+  raw t_tied      0.677 wins 24 loses 22 p 5.2e-01 Holm 1.0e+00
+  raw FCM         0.670 wins 28 loses 23 p 4.5e-01 Holm 1.0e+00
+  raw NEW         0.669 wins 15 loses 17 p 8.1e-01 Holm 1.0e+00
+  raw FCM_window  0.662 wins 30 loses 17 p 1.1e-01 Holm 4.3e-01
+  raw GK          0.620 wins 35 loses 15 p 7.0e-03 Holm 3.5e-02 *
+  raw GK_window   0.610 wins 38 loses 14 p 2.7e-04 Holm 1.6e-03 *
+  raw gauss_tied  0.607 wins 38 loses 12 p 7.7e-05 Holm 5.4e-04 *
+  raw t_full      0.597 wins 42 loses 10 p 6.8e-06 Holm 5.5e-05 *
+  raw GG          0.561 wins 41 loses 11 p 4.3e-07 Holm 3.9e-06 *
+  raw gauss_full  0.557 wins 43 loses 8 p 2.4e-07 Holm 2.7e-06 *
+  raw GK_entropy  0.550 wins 43 loses 8 p 3.4e-07 Holm 3.4e-06 *
+
+H3b, rivals with our step, auc: NEW calibrated 0.684
+  cal t_tied      0.680 wins 22 loses 23 p 7.6e-01 Holm 7.6e-01
+  cal FCM_window  0.654 wins 30 loses 18 p 5.9e-02 Holm 1.8e-01
+  cal FCM         0.653 wins 27 loses 23 p 1.6e-01 Holm 3.2e-01
+  cal GK_window   0.640 wins 38 loses 13 p 1.6e-03 Holm 7.9e-03 *
+  cal gauss_tied  0.628 wins 35 loses 14 p 1.7e-03 Holm 7.9e-03 *
+  cal t_full      0.613 wins 41 loses 10 p 2.4e-05 Holm 1.7e-04 *
+  cal GK          0.600 wins 37 loses 12 p 4.0e-04 Holm 2.4e-03 *
+  cal GG          0.577 wins 41 loses 11 p 1.4e-05 Holm 1.2e-04 *
+  cal gauss_full  0.576 wins 42 loses 9 p 1.3e-05 Holm 1.2e-04 *
+  cal GK_entropy  0.576 wins 41 loses 11 p 6.5e-06 Holm 6.5e-05 *
+
+H3a, as published, ece: NEW calibrated 0.190
+  raw FCM         0.209 wins 24 loses 27 p 4.4e-01 Holm 4.4e-01
+  raw GK          0.238 wins 34 loses 16 p 1.4e-02 Holm 2.8e-02 *
+  raw NEW         0.319 wins 43 loses 6 p 8.6e-08 Holm 2.6e-07 *
+  raw t_tied      0.339 wins 43 loses 8 p 4.0e-08 Holm 1.8e-07 *
+  raw gauss_tied  0.348 wins 44 loses 6 p 3.4e-08 Holm 1.8e-07 *
+  raw gauss_full  0.352 wins 44 loses 6 p 2.6e-08 Holm 1.8e-07 *
+  raw GK_window   0.355 wins 45 loses 4 p 1.0e-08 Holm 8.7e-08 *
+  raw t_full      0.357 wins 46 loses 4 p 6.2e-09 Holm 6.9e-08 *
+  raw GG          0.360 wins 43 loses 7 p 2.6e-08 Holm 1.8e-07 *
+  raw GK_entropy  0.367 wins 45 loses 6 p 9.6e-09 Holm 8.7e-08 *
+  raw FCM_window  0.372 wins 43 loses 5 p 6.6e-09 Holm 6.9e-08 *
+
+H3b, rivals with our step, ece: NEW calibrated 0.190
+  cal GK_window   0.173 wins 22 loses 26 p 2.4e-01 Holm 1.0e+00
+  cal t_full      0.189 wins 22 loses 28 p 5.8e-01 Holm 1.0e+00
+  cal GK          0.211 wins 32 loses 17 p 1.3e-01 Holm 7.8e-01
+  cal GK_entropy  0.213 wins 29 loses 21 p 3.4e-01 Holm 1.0e+00
+  cal GG          0.214 wins 26 loses 22 p 4.4e-01 Holm 1.0e+00
+  cal t_tied      0.214 wins 32 loses 17 p 1.8e-02 Holm 1.5e-01
+  cal gauss_full  0.215 wins 29 loses 19 p 3.4e-01 Holm 1.0e+00
+  cal gauss_tied  0.232 wins 33 loses 17 p 2.1e-02 Holm 1.5e-01
+  cal FCM         0.261 wins 36 loses 14 p 3.6e-04 Holm 3.2e-03 *
+  cal FCM_window  0.264 wins 36 loses 12 p 9.6e-06 Holm 9.6e-05 *
+
+H3a, as published, top: NEW calibrated 0.740
+  raw NEW         0.737 wins 13 loses 18 p 3.1e-01 Holm 3.1e-01
+  raw t_tied      0.719 wins 27 loses 17 p 9.5e-02 Holm 1.9e-01
+  raw gauss_tied  0.703 wins 29 loses 17 p 4.6e-02 Holm 1.4e-01
+  raw GK_window   0.693 wins 33 loses 16 p 4.0e-03 Holm 2.0e-02 *
+  raw FCM_window  0.682 wins 33 loses 15 p 6.2e-04 Holm 3.7e-03 *
+  raw t_full      0.677 wins 36 loses 13 p 6.0e-05 Holm 6.0e-04 *
+  raw gauss_full  0.673 wins 40 loses 10 p 1.0e-04 Holm 9.1e-04 *
+  raw FCM         0.671 wins 29 loses 16 p 8.3e-03 Holm 3.3e-02 *
+  raw GG          0.669 wins 37 loses 14 p 1.7e-04 Holm 1.4e-03 *
+  raw GK_entropy  0.645 wins 42 loses 9 p 1.5e-06 Holm 1.7e-05 *
+  raw GK          0.629 wins 40 loses 10 p 2.0e-04 Holm 1.4e-03 *
+
+H3b, rivals with our step, top: NEW calibrated 0.740
+  cal t_tied      0.724 wins 28 loses 16 p 4.9e-02 Holm 6.4e-02
+  cal GK_window   0.708 wins 33 loses 16 p 1.5e-02 Holm 4.4e-02 *
+  cal gauss_tied  0.707 wins 30 loses 17 p 3.2e-02 Holm 6.4e-02
+  cal t_full      0.687 wins 35 loses 12 p 4.7e-04 Holm 3.3e-03 *
+  cal FCM_window  0.683 wins 33 loses 16 p 6.4e-04 Holm 3.8e-03 *
+  cal gauss_full  0.679 wins 39 loses 11 p 3.0e-04 Holm 2.4e-03 *
+  cal GG          0.677 wins 35 loses 15 p 6.4e-04 Holm 3.8e-03 *
+  cal GK_entropy  0.658 wins 42 loses 8 p 7.8e-06 Holm 7.8e-05 *
+  cal FCM         0.653 wins 30 loses 16 p 2.5e-03 Holm 9.9e-03 *
+  cal GK          0.616 wins 42 loses 10 p 9.7e-05 Holm 8.7e-04 *
+
+H4, effect of the step on Brier
+  NEW         0.652 -> 0.533 p 1.9e-08 Holm 5.8e-08
+  FCM         0.622 -> 0.686 p 2.7e-04 Holm 5.4e-04
+  FCM_window  0.764 -> 0.659 p 7.3e-09 Holm 3.7e-08
+  GK          0.677 -> 0.668 p 6.0e-01 Holm 6.0e-01
+  GK_window   0.717 -> 0.552 p 1.3e-09 Holm 1.2e-08
+  GG          0.722 -> 0.602 p 6.6e-10 Holm 6.9e-09
+  GK_entropy  0.747 -> 0.612 p 1.7e-09 Holm 1.3e-08
+  gauss_full  0.709 -> 0.595 p 6.3e-10 Holm 6.9e-09
+  gauss_tied  0.702 -> 0.592 p 3.4e-09 Holm 2.0e-08
+  t_full      0.720 -> 0.565 p 2.1e-09 Holm 1.5e-08
+  t_tied      0.691 -> 0.573 p 1.0e-08 Holm 4.1e-08

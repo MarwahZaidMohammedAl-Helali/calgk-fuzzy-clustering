@@ -1,0 +1,112 @@
+runs {'NEW': 189, 'FCM': 189, 'FCM_window': 189, 'GK': 189, 'GK_pooled': 189, 'GG': 189, 'GK_entropy': 189, 'GK_rooted': 189, 'PFCM': 189, 'kmeans': 189, 'ward': 189, 'spectral': 189, 'gmm_tied': 189, 'gmm_full': 189, 'gmm_diag': 189, 'gauss_tied': 189, 'gauss_full': 189, 't_tied': 189, 't_full': 189, 'ab_m2': 189, 'ab_square': 189, 'ab_nopool': 189, 'ab_onepool': 189, 'ab_nosize': 189, 'GK_window': 189, 'gauss_pooled': 189, 'R FKM.ent': 189, 'R FKM.pf': 189, 'R FKM.noise': 189, 'R mclust': 189}
+failed {'R FKM.noise': 1}
+22 rivals
+
+PART 1, H1, primary, ARI: 52 units, NEW mean 0.454
+  gauss_full     0.435  NEW wins 26 loses 17  p 0.19  Holm 0.38
+  t_full         0.432  NEW wins 26 loses 20  p 0.22  Holm 0.38
+  GG             0.424  NEW wins 28 loses 16  p 0.065  Holm 0.26
+  gmm_full       0.423  NEW wins 31 loses 17  p 0.093  Holm 0.28
+  gmm_tied       0.414  NEW wins 26 loses 16  p 0.033  Holm 0.17
+  GK_entropy     0.408  NEW wins 33 loses 13  p 0.0012  Holm 0.011 *
+  gauss_tied     0.406  NEW wins 27 loses 16  p 0.022  Holm 0.13
+  t_tied         0.401  NEW wins 36 loses 12  p 6.9e-05  Holm 0.00097 *
+  spectral       0.395  NEW wins 32 loses 18  p 0.0097  Holm 0.068
+  gmm_diag       0.388  NEW wins 37 loses 12  p 0.0012  Holm 0.011 *
+  ward           0.387  NEW wins 36 loses  8  p 1.4e-05  Holm 0.00022 *
+  kmeans         0.383  NEW wins 39 loses  7  p 1.6e-05  Holm 0.00024 *
+  FCM_window     0.380  NEW wins 41 loses  6  p 1.1e-05  Holm 0.00019 *
+  FCM            0.367  NEW wins 34 loses 15  p 0.001  Holm 0.01 *
+  GK_pooled      0.322  NEW wins 37 loses 13  p 0.00023  Holm 0.0028 *
+  R mclust       0.319  NEW wins 34 loses 15  p 0.00034  Holm 0.0038 *
+  GK             0.310  NEW wins 39 loses 11  p 8.3e-05  Holm 0.0011 *
+  GK_rooted      0.293  NEW wins 42 loses  9  p 1e-05  Holm 0.00018 *
+  R FKM.ent      0.284  NEW wins 42 loses  7  p 2.3e-06  Holm 4.3e-05 *
+  PFCM           0.267  NEW wins 41 loses  9  p 3.6e-07  Holm 7.5e-06 *
+  R FKM.noise    0.257  NEW wins 44 loses  8  p 8.4e-07  Holm 1.7e-05 *
+  R FKM.pf       0.159  NEW wins 48 loses  4  p 3.2e-09  Holm 7.1e-08 *
+
+H2 GK m=2 0.310, m=1+2/d 0.431, better 42 worse 9, p 1.9e-05
+
+Parts of the method, primary: 52 units, NEW mean 0.454
+  ab_nosize      0.455  NEW wins 16 loses 14  p 0.91  Holm 1
+  ab_square      0.447  NEW wins 15 loses 17  p 0.95  Holm 1
+  gauss_pooled   0.435  NEW wins 22 loses 20  p 0.32  Holm 0.97
+  ab_nopool      0.435  NEW wins 26 loses 17  p 0.15  Holm 0.59
+  GK_window      0.431  NEW wins 28 loses 15  p 0.045  Holm 0.23
+  ab_onepool     0.413  NEW wins 29 loses 13  p 0.0015  Holm 0.0089 *
+  ab_m2          0.039  NEW wins 50 loses  1  p 5.9e-10  Holm 4.1e-09 *
+
+All 63, ARI: 63 units, NEW mean 0.398
+  gauss_full     0.378  NEW wins 33 loses 20  p 0.069  Holm 0.16
+  t_full         0.376  NEW wins 34 loses 21  p 0.078  Holm 0.16
+  GG             0.370  NEW wins 32 loses 19  p 0.033  Holm 0.16
+  gmm_full       0.368  NEW wins 38 loses 20  p 0.04  Holm 0.16
+  gmm_tied       0.365  NEW wins 32 loses 19  p 0.033  Holm 0.16
+  GK_entropy     0.357  NEW wins 39 loses 14  p 0.00028  Holm 0.0026 *
+  gauss_tied     0.356  NEW wins 32 loses 20  p 0.024  Holm 0.14
+  t_tied         0.347  NEW wins 42 loses 15  p 5.5e-05  Holm 0.00064 *
+  spectral       0.343  NEW wins 40 loses 19  p 0.0025  Holm 0.017 *
+  ward           0.338  NEW wins 42 loses  9  p 2.1e-06  Holm 3.4e-05 *
+  gmm_diag       0.338  NEW wins 44 loses 13  p 0.00014  Holm 0.0014 *
+  kmeans         0.333  NEW wins 47 loses  9  p 2.8e-06  Holm 4.2e-05 *
+  FCM_window     0.330  NEW wins 49 loses  8  p 1.4e-06  Holm 2.5e-05 *
+  FCM            0.322  NEW wins 42 loses 18  p 0.00049  Holm 0.0039 *
+  GK_pooled      0.280  NEW wins 45 loses 14  p 4e-05  Holm 0.00052 *
+  R mclust       0.272  NEW wins 41 loses 18  p 5.4e-05  Holm 0.00064 *
+  GK             0.268  NEW wins 48 loses 12  p 1.3e-05  Holm 0.00018 *
+  GK_rooted      0.257  NEW wins 47 loses 13  p 2e-06  Holm 3.3e-05 *
+  R FKM.ent      0.246  NEW wins 51 loses  8  p 1.5e-07  Holm 2.9e-06 *
+  PFCM           0.234  NEW wins 48 loses 12  p 8e-08  Holm 1.7e-06 *
+  R FKM.noise    0.228  NEW wins 51 loses 11  p 1.8e-07  Holm 3.3e-06 *
+  R FKM.pf       0.141  NEW wins 55 loses  4  p 1.3e-10  Holm 2.8e-09 *
+
+Primary, NMI: 52 units, NEW mean 0.567
+  t_full         0.541  NEW wins 28 loses 15  p 0.03  Holm 0.04 *
+  gauss_full     0.536  NEW wins 32 loses 12  p 0.0041  Holm 0.021 *
+  gmm_tied       0.533  NEW wins 29 loses 15  p 0.02  Holm 0.04 *
+  t_tied         0.531  NEW wins 33 loses 12  p 0.00016  Holm 0.0015 *
+  gmm_full       0.529  NEW wins 35 loses 13  p 0.0048  Holm 0.021 *
+  gauss_tied     0.528  NEW wins 26 loses 11  p 0.012  Holm 0.036 *
+  GG             0.528  NEW wins 32 loses 13  p 0.0012  Holm 0.0087 *
+  spectral       0.522  NEW wins 34 loses 14  p 0.0021  Holm 0.012 *
+  GK_entropy     0.520  NEW wins 37 loses  7  p 6.1e-06  Holm 6.1e-05 *
+  ward           0.509  NEW wins 37 loses  7  p 3.1e-06  Holm 3.4e-05 *
+  gmm_diag       0.506  NEW wins 39 loses 10  p 0.00018  Holm 0.0015 *
+  kmeans         0.495  NEW wins 39 loses  8  p 1.1e-06  Holm 1.4e-05 *
+  FCM_window     0.492  NEW wins 41 loses  8  p 9e-07  Holm 1.3e-05 *
+  FCM            0.443  NEW wins 41 loses  8  p 1.1e-06  Holm 1.4e-05 *
+  GK_pooled      0.400  NEW wins 45 loses  5  p 1.3e-08  Holm 2.3e-07 *
+  GK             0.382  NEW wins 42 loses  7  p 9.5e-08  Holm 1.4e-06 *
+  GK_rooted      0.370  NEW wins 46 loses  4  p 2.7e-08  Holm 4.4e-07 *
+  PFCM           0.348  NEW wins 47 loses  4  p 8.2e-09  Holm 1.5e-07 *
+
+Families, primary, ARI: 37 units, NEW mean 0.446
+  gmm_full       0.433  NEW wins 19 loses 16  p 0.68  Holm 1
+  gauss_full     0.432  NEW wins 14 loses 16  p 0.73  Holm 1
+  t_full         0.432  NEW wins 14 loses 17  p 0.9  Holm 1
+  GG             0.423  NEW wins 17 loses 13  p 0.39  Holm 1
+  GK_entropy     0.405  NEW wins 22 loses 10  p 0.022  Holm 0.17
+  gmm_tied       0.397  NEW wins 19 loses 11  p 0.053  Holm 0.32
+  gmm_diag       0.392  NEW wins 22 loses 11  p 0.074  Holm 0.37
+  kmeans         0.391  NEW wins 26 loses  6  p 0.0027  Holm 0.033 *
+  FCM_window     0.386  NEW wins 28 loses  5  p 0.0017  Holm 0.022 *
+  ward           0.385  NEW wins 24 loses  6  p 0.0015  Holm 0.021 *
+  t_tied         0.385  NEW wins 26 loses 10  p 0.00041  Holm 0.0077 *
+  FCM            0.381  NEW wins 24 loses 12  p 0.033  Holm 0.23
+  gauss_tied     0.381  NEW wins 20 loses 11  p 0.018  Holm 0.16
+  spectral       0.379  NEW wins 25 loses  9  p 0.0083  Holm 0.083
+  R FKM.ent      0.330  NEW wins 28 loses  7  p 0.0011  Holm 0.017 *
+  GK             0.316  NEW wins 27 loses  8  p 0.003  Holm 0.033 *
+  GK_pooled      0.315  NEW wins 28 loses  8  p 0.0012  Holm 0.018 *
+  GK_rooted      0.297  NEW wins 28 loses  8  p 0.00073  Holm 0.013 *
+  R mclust       0.293  NEW wins 24 loses 10  p 0.00094  Holm 0.016 *
+  PFCM           0.274  NEW wins 29 loses  7  p 1.1e-05  Holm 0.00023 *
+  R FKM.noise    0.272  NEW wins 30 loses  7  p 0.00018  Holm 0.0035 *
+  R FKM.pf       0.155  NEW wins 33 loses  4  p 4.7e-08  Holm 1e-06 *
+tab 10 gmm_diag 0.54 gmm_full 0.48 ab_nosize 0.48 ab_nopool 0.47 GK_window 0.46 NEW 0.45 ab_square 0.45 gauss_full 0.45 GK_entropy 0.44
+cyt 4 gauss_pooled 0.59 gauss_tied 0.56 GG 0.54 gmm_tied 0.53 GK_pooled 0.51 ab_square 0.50 t_tied 0.50 NEW 0.48 ab_onepool 0.48
+img 3 ab_nosize 0.37 ab_square 0.35 NEW 0.34 GK_window 0.34 ab_nopool 0.33 t_full 0.33 gauss_pooled 0.31 gmm_full 0.30 GK_entropy 0.30
+ram 24 ab_nosize 0.48 NEW 0.47 ab_square 0.45 gauss_full 0.45 t_full 0.45 GK_window 0.45 ab_nopool 0.44 gauss_pooled 0.43 ab_onepool 0.42
+sc 11 gauss_tied 0.47 gauss_pooled 0.46 gmm_tied 0.45 NEW 0.45 ab_square 0.45 R mclust 0.45 t_tied 0.44 spectral 0.44 ab_onepool 0.44
+median seconds {'NEW': 0.1, 'FCM': 0.0, 'FCM_window': 0.0, 'GK': 0.3, 'GK_pooled': 0.2, 'GG': 0.1, 'GK_entropy': 0.2, 'GK_rooted': 0.1, 'PFCM': 0.0, 'kmeans': 0.0, 'ward': 0.0, 'spectral': 0.0, 'gmm_tied': 0.0, 'gmm_full': 0.1, 'gmm_diag': 0.0, 'gauss_tied': 0.2, 'gauss_full': 0.2, 't_tied': 0.5, 't_full': 0.5, 'ab_m2': 0.1, 'ab_square': 0.1, 'ab_nopool': 0.1, 'ab_onepool': 0.1, 'ab_nosize': 0.1, 'GK_window': 0.1, 'gauss_pooled': 0.2}
